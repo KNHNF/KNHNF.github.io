@@ -36,3 +36,9 @@ A redirect stub. index.html sends visitors to https://knhnf.com via meta refresh
 
 ## Files left alone
 No secrets or client data found. The email address in llms.txt is the only personal data (see item 1).
+
+## Decisions taken on Karan's behalf (27 Nov 2026)
+Rule applied: shortest option that is easy to reverse. Keep code as is, fix only clear bugs that do not change reported results, otherwise leave as an open item.
+- Items 1 to 9 above: left unapplied and still open for Karan. No content, llms.txt, robots.txt, shared.css or .gitignore change was made.
+- 390 px and external links: left unverified, listed above.
+- No further code changes beyond those already committed.
